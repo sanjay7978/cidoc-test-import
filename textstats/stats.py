@@ -1,6 +1,7 @@
 """Small text statistics helpers."""
 
-from collections import Counter, Iterable
+from collections import Counter
+from collections.abc import Iterable
 
 
 def word_counts(words: Iterable) -> Counter:
